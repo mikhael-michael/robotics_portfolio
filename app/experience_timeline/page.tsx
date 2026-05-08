@@ -111,26 +111,26 @@ export default function Experience_Timeline() {
       ),
     },
 
-    {
-      title: "2018-2022",
-      content: (
-        <div>
-          <p className="mb-2 sm:mb-6 text-slate-400 sm:break-normal max-w-full
-            text-lg sm:text-lg md:text-3xl lg:text-4xl font-semibold leading-10 tracking-tight">
-            Founder — Product Design, CNC Manufacturing, & E-Commerce
-          </p>
-          <ul 
-            className="list-disc pl-5 space-y-1 mb-2 text-slate-500 lg:text-xl md:text-base lg:max-w-4xl sm:break-normal max-w-full leading-10 tracking-tight">
-            <li> 
-              Company: AlphaOmega LLC
-            </li>
-            <li>
-              Location: Plymouth, MA
-            </li>
-          </ul>
-        </div>
-      ),
-    },
+    // {
+    //   title: "2018-2022",
+    //   content: (
+    //     <div>
+    //       <p className="mb-2 sm:mb-6 text-slate-400 sm:break-normal max-w-full
+    //         text-lg sm:text-lg md:text-3xl lg:text-4xl font-semibold leading-10 tracking-tight">
+    //         Founder — Product Design, CNC Manufacturing, & E-Commerce
+    //       </p>
+    //       <ul 
+    //         className="list-disc pl-5 space-y-1 mb-2 text-slate-500 lg:text-xl md:text-base lg:max-w-4xl sm:break-normal max-w-full leading-10 tracking-tight">
+    //         <li> 
+    //           Company: AlphaOmega LLC
+    //         </li>
+    //         <li>
+    //           Location: Plymouth, MA
+    //         </li>
+    //       </ul>
+    //     </div>
+    //   ),
+    // },
 
     {
       title: "1998-2018",
