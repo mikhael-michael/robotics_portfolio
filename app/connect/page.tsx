@@ -42,7 +42,7 @@ export default function ConnectPage() {
               icon={<Linkedin className="h-6 w-6 text-neutral-400" />}
               title={
                 <a
-                  href="https://www.linkedin.com/in/algorithmichael/"
+                  href="https://www.linkedin.com/in/michaelprimavera-engineer/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-center break-normal"
@@ -58,7 +58,7 @@ export default function ConnectPage() {
               icon={<Github className="h-6 w-6 text-neutral-400" />}
               title={
                 <a
-                  href="https://github.com/mprimavera"
+                  href="https://github.com/mikhael-michael"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-center break-normal"
