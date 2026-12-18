@@ -14,27 +14,6 @@ export default function Experience_Timeline() {
     const [open, setOpen] = useState(false);
 
   const data = [
-      {
-      title: "Nov 2017 - Present",
-      content: (
-        <div>
-          <p className="mb-2 sm:mb-6 text-slate-400 sm:break-normal max-w-full
-            text-lg sm:text-lg md:text-3xl lg:text-4xl font-semibold leading-10 tracking-tight">
-            Algorithmic Trader
-          </p>
-          <ul 
-            className="list-disc pl-5 space-y-1 mb-2 text-slate-500 lg:text-xl md:text-base lg:max-w-4xl sm:break-normal max-w-full leading-10 tracking-tight">
-            <li>
-              Development of asset-specific predictive pricing models combining historical price data with supply metrics and structural indicators to
-              generate systematic alpha signals
-            </li>
-            <li>
-              Translation of projection models into executable rule-based trading system logic
-            </li>
-          </ul>
-        </div>
-      ),
-    },
 
     {
       title: "Jan 2027",
@@ -52,6 +31,60 @@ export default function Experience_Timeline() {
             className="list-disc pl-5 space-y-1 mb-2 text-slate-500 lg:text-xl md:text-base lg:max-w-4xl sm:break-normal max-w-full leading-10 tracking-tight">
             <li>
               Admitted to the online M.S. in Artificial Intelligence; full enrollment pending completion of prerequisite coursework
+            </li>
+          </ul>
+        </div>
+      ),
+    },
+
+    {
+      title: "Aug 2026 - Present",
+      content: (
+        <div>
+          <p className="mb-2 sm:mb-6 text-slate-400 sm:break-normal max-w-full
+            text-lg sm:text-lg md:text-3xl lg:text-4xl font-semibold leading-10 tracking-tight">
+            Founder — MIKHAEL LLC
+          </p>
+          <ul className="list-disc pl-5 space-y-1 mb-2 text-slate-500 lg:text-xl md:text-base lg:max-w-4xl sm:break-normal max-w-full leading-10 tracking-tight">
+            <li>
+              Founded an engineering and technology company focused on designing intelligent systems that transform inefficient processes into precise, repeatable operations.
+            </li>
+            <li>
+              Designed and launched the Alloy vCard, a precision-machined aluminum product featuring permanently embedded vCard contact information.
+            </li>
+            <li>
+              Independently designed and developed a custom web-based configuration application and API, automating customer personalization, design verification, and order processing through Shopify and Cloudflare integrations.
+            </li>
+            <li>
+              Engineered an integrated fulfillment workflow connecting customer-submitted designs and order data to laser engraving and standardized shipping operations.
+            </li>
+            <li>
+              Website:{" "}
+              <a href="https://mikhael.tech" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline">
+                mikhael.tech
+              </a>
+            </li>
+          </ul>
+        </div>
+      ),
+    },
+
+    {
+      title: "Nov 2017 - Present",
+      content: (
+        <div>
+          <p className="mb-2 sm:mb-6 text-slate-400 sm:break-normal max-w-full
+            text-lg sm:text-lg md:text-3xl lg:text-4xl font-semibold leading-10 tracking-tight">
+            Algorithmic Trader
+          </p>
+          <ul 
+            className="list-disc pl-5 space-y-1 mb-2 text-slate-500 lg:text-xl md:text-base lg:max-w-4xl sm:break-normal max-w-full leading-10 tracking-tight">
+            <li>
+              Development of asset-specific predictive pricing models combining historical price data with supply metrics and structural indicators to
+              generate systematic alpha signals
+            </li>
+            <li>
+              Translation of projection models into executable rule-based trading system logic
             </li>
           </ul>
         </div>
