@@ -58,7 +58,7 @@ export default function ConnectPage() {
               icon={<Github className="h-6 w-6 text-neutral-400" />}
               title={
                 <a
-                  href="https://github.com/mikhael-michael"
+                  href="https://github.com/orgs/mikhael-tech-org/repositories"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-center break-normal"
